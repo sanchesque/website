@@ -33,12 +33,15 @@ Nombres sugeridos, con fecha delante: `AAAA-MM-DD-google-paginas.zip`,
 - ¿Hay avisos en Mejoras/datos estructurados o en Core Web Vitals? (P-4)
 - ¿PageSpeed/Lighthouse ya dio cifras? (H-M4)
 
-## Local y en vivo
+## Local, en vivo y por API
 
 - `python3 scripts/check_site.py _site` tras el último build: nº de
   páginas, errores, avisos.
-- `scripts/seo_weekly.sh` (salidas en `docs/seo/live-*.txt`): ¿alguna
-  alerta de L-03/L-04 durante el mes?
+- `scripts/seo_weekly.sh` (salidas en `docs/seo/live-*.txt`,
+  `gsc-AAAA-MM-DD/` y `bing-AAAA-MM-DD/`): ¿alguna alerta de L-03/L-04
+  o L-06 durante el mes? GSC da sitemaps + searchanalytics +
+  urlInspection; Bing, feeds + tráfico.
+- Generar este informe con `scripts/seo_monthly.sh`.
 
 ## Acciones
 

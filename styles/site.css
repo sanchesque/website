@@ -130,14 +130,7 @@ img { max-width: 100%; display: block; }
   .hero { padding: var(--sp-7) 0; }
   .hero-grid { grid-template-columns: 1fr; }
 }
-.hero .kicker {
-  font: 600 var(--fs-small) var(--font); text-transform: uppercase;
-  letter-spacing: 0.18em; color: var(--charcoal); margin-bottom: var(--sp-3);
-}
 .hero .lead { font-size: 1.25rem; max-width: 34ch; color: var(--charcoal); }
-.hero-logo {
-  width: clamp(180px, 24vw, 280px); height: auto;
-}
 /* hero photo slot: a square beach illustration until the real photo
    exists; swap the <img> src when it does */
 .hero-photo {
@@ -160,6 +153,8 @@ img { max-width: 100%; display: block; }
 @media (min-width: 720px) {
   .grid--2, .grid--4 { grid-template-columns: repeat(2, 1fr); }
   .grid--3 { grid-template-columns: repeat(3, 1fr); }
+  /* four app cards (Garaticker "where to use them"): 2x2, not 3+1 */
+  .grid--apps { grid-template-columns: repeat(2, 1fr); }
 }
 @media (min-width: 1200px) {
   .grid--4 { grid-template-columns: repeat(4, 1fr); }
@@ -210,6 +205,8 @@ img { max-width: 100%; display: block; }
   background: var(--paper); border-radius: var(--radius); padding: var(--sp-3) var(--sp-4);
   font-weight: 600; color: var(--ink);
 }
+/* on white sections the cards need the mist border to be visible */
+.section:not(.section--alt) .questions li { border: 1px solid var(--mist); }
 .step-num { font: 700 var(--fs-small) var(--font); letter-spacing: 0.12em; color: var(--charcoal); }
 .prose h2 { margin-top: var(--sp-6); }
 .prose h3 { margin-top: var(--sp-5); }

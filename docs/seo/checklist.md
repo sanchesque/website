@@ -5,20 +5,22 @@ Propuesta de la subsesión «Sanchesque.com · SEO» (24-nov-2026), de
 (vía Gestión): todas entran en `scripts/check_site.py`**, con estos
 ajustes decididos al implementar:
 
-- C-01 a C-14 entran como **errores** salvo la parte de `lastmod` de
-  C-07, que entra como **aviso**: `lastmod` solo debe reflejar cambios
-  de contenido visible (H-M1) y, con el criterio estricto de `git log`,
-  falla hoy en `/legal/` y `/en/legal/` (cambiaron las cabeceras OG el
-  24-nov sin tocar el contenido).
+- C-01 a C-17 entran como **errores** salvo la parte de `lastmod` de
+  C-07, que entra como **aviso** (desde `0a1623b` compara solo el texto
+  visible de `<main>`, así que legal ya no avisa). C-16 (reglas 301 de
+  `…/help/*/sitemap.xml` en `_redirects`, H-A1) y C-17 (`og:image` propio
+  por producto) se añadieron el 30-nov por orden de Alex.
 - W-01 a W-04 entran como **avisos**.
 - L-01 a L-05 entran en el modo **`--live`**:
   `python3 scripts/check_site.py --live` (comprueba la web publicada
   con agente de usuario propio, H-B8; la lanza la madre a mano tras cada
-  publicación).
+  publicación). **L-06** (sitemaps de GSC/Bing sin warnings/errores vía
+  API) vive en `scripts/seo_weekly.sh`, que es quien tiene las
+  credenciales.
 
-Verificado el 24-nov sobre `_site/` y el repo: 25 páginas, 0 errores y
-5 avisos (W-01 en los títulos de la ayuda, que arregla Garaticker, y
-C-07 en legal). `--live` contra producción: L-01 a L-05 pasan.
+Verificado el 30-nov sobre `_site/`, el repo y en vivo: 25 páginas,
+**0 errores y 0 avisos**, L-01 a L-05 pasan (W-01 se cerró con los
+títulos nuevos de la ayuda en `0d45ee7`).
 
 ---
 
@@ -56,6 +58,8 @@ publicación, así que un fallo para el despliegue.
 | C-12 | Existen `tabaibi/index.html` y `en/tabaibi/index.html`, y su canónica es `/tabaibi/` y `/en/tabaibi/` | `/tabaibi/`, `/en/tabaibi/` | URL fijas que enlaza «powered by tabaibi» |
 | C-13 | No se publica nada de `garaticker/artists` ni ninguna página de privacidad de Garaticker | `_site/` | Reglas fijas: guía para artistas y privacidad fuera |
 | C-14 | Ningún enlace interno a `index.html` ni a una carpeta sin barra final | propias | Evita 307 y 301 innecesarios (H-B1) |
+| C-16 | Cada subpágina de la ayuda tiene su regla 301 de `…/sitemap.xml` a la raíz de la ayuda en `_redirects` (o el generador en `build_site.sh`) | `_site/_redirects` | Regresión de H-A1 |
+| C-17 | `/tabaibi/` y `/garaticker/` (es/en) usan su `og:image` propio (`img/brand/<producto>/og-image.png`) y existe en el build | páginas de producto | Vistas previas correctas por producto |
 
 El 24-nov fallaban C-05 (legal sin Open Graph, H-B5), C-07 (`lastmod`,
 H-M1) y C-14 si se cuentan los enlaces `./` y `../` como carpetas (no
@@ -90,6 +94,10 @@ después de publicar, con `curl` o `urllib` y un agente de usuario propio
   `hreflang`.
 - L-05 · Googlebot, Bingbot, GPTBot y OAI-SearchBot (por agente de
   usuario) reciben 200 en `/` y `/robots.txt`.
+- L-06 · Los sitemaps de Google Search Console y de Bing Webmaster Tools
+  no tienen warnings ni errores (vía API; implementado en
+  `scripts/seo_weekly.sh`, no en `check_site.py`, porque necesita las
+  credenciales del llavero/`~/.secrets`).
 
 ## Fuera del script, a mano
 

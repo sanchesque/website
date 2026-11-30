@@ -79,6 +79,10 @@ Entrada de la madre: `admin/web-backlog.md`.
   indexadas, 1 redirección normal, 3 de la ayuda rastreadas sin indexar;
   `coverage-2026-11-25.md`). **P-3 (Bing) ya está hecho** vía API:
   `bing-2026-11-25.md`. **P-1 a P-3 cerrados.**
+- 30-nov · Estado verificado sin Alex (`state-2026-11-30.md`): live
+  0/0, L-01..L-05 pasan; H-A1 con 301 y fix en origen; GSC 3 sitemaps
+  sin errores, 65 impr./2 clics, todas las URL inspeccionadas PASS
+  indexadas (las 3 «sin indexar» del 25-nov ya indexadas); Bing OK.
 - **F-404 (hacia el 7-dic):** vigilar si baja el 21 % de 404 de
   Googlebot; F-HA1, unas 2-3 semanas tras `456ac08`.
 - **H-M3, H-B3, H-B6, H-B7 y el origen de H-A1:** a Garaticker por su
@@ -87,6 +91,24 @@ Entrada de la madre: `admin/web-backlog.md`.
 - **Cron del rastreo semanal:** pendiente de programar; los
   recordatorios de fechas clave (7-dic, etc.) ya están programados
   desde Gestión (aviso de Gestión, 24-nov).
+- 30-nov · Por orden de Alex (vía Gestión): **C-16** (reglas 301 de
+  `…/help/*/sitemap.xml` en `_redirects`, regresión de H-A1) y **C-17**
+  (`og:image` propio por producto) en `check_site.py`;
+  `seo_weekly.sh` ampliado (fetch GSC vía `gsc_fetch.py` + Bing vía API
+  del llavero, guarda `gsc-AAAA-MM-DD/` y `bing-AAAA-MM-DD/`, alerta
+  exit 2 en L-03/L-04, errores locales y L-06 de sitemaps GSC/Bing);
+  `scripts/seo_monthly.sh` nuevo (genera `monthly-AAAA-MM.md` desde la
+  plantilla con hash de `origin/master` y último `live-*.txt`).
+  Verificado el 30-nov: repo, `_site` y `--live` en 0 errores/0 avisos;
+  `seo_weekly.sh` exit 0 con GSC (65 impr., 2 clics) y Bing OK.
+  L-06 quedó en `seo_weekly.sh` porque necesita credenciales.
+- 30-nov · Refresco de estado: `seo_weekly.sh` a mano →
+  `live-2026-11-30.txt` (25 páginas, **0 avisos**, L-01 a L-05 pasan;
+  W-01 y C-07 ya no avisan tras `0d45ee7` y `0a1623b`); GSC vía API →
+  `gsc-2026-11-30/` (3 sitemaps descargados el 25/27/30-nov, 0 errores;
+  65 impresiones y 2 clics en nov, posición media bajando a ~7; `/`
+  PASS indexada); Bing vía API (sitemap principal releído el 27-nov,
+  1 impresión). H-A1 tiene ya fix en origen (`0d45ee7`) y H-B3 cerrado.
 
 ## Reglas
 

@@ -19,11 +19,15 @@
 
 ## Hecho
 
+- 28-nov · Claude, con el sí de Alex: DMARC de `p=none` a
+  `p=quarantine` en Cloudflare; los dos servidores de Cloudflare y
+  8.8.8.8 ya lo sirven (1.1.1.1 con caché de hasta 5 min). Motivo: un
+  aviso de alta en ChatGPT con `hello@`; los MX solo van a Proton.
 - 27-nov · Claude: ayuda de Garaticker re-sincronizada desde su
   `f887128` (`sync_garaticker.sh help`): la G como favicon y logo de
   cabecera, títulos más largos (H-B3, ya sin avisos W-01) y su arreglo
-  del sitemap en el tema (H-A1). `check_site.py` sin avisos. Local,
-  falta push con el sí de Alex.
+  del sitemap en el tema (H-A1). Publicado con el sí de Alex en
+  `0d45ee7`; comprobado en vivo, sin errores de consola.
 - 27-nov · Claude, con el sí de Alex: publicado `0a1623b` (C-07 sobre
   texto visible y traspasos del 27-nov); Workers Builds bien,
   `check_site.py --live` en verde. Brand `bd1c0f7` sincronizado con
@@ -88,6 +92,24 @@
   copiado por `sync_brand.sh`). La ayuda lo cambia en su tema
   (`docs-theme/main.html`); Garaticker lo hizo y el 24-nov se trajo
   con `sync_garaticker.sh help` (14 páginas, solo imagen y alt).
+- 30-nov · Vibe, segunda orden de Alex vía Gestión (sin push): revisión
+  de diseño aplicada en local: sin `.step-num` en los servicios de `/`
+  y `/en/` (se conservan en «Cómo funciona»), `<br>` fuera de los h1
+  del hero (balance solo), comentarios HTML de `index.html` a inglés
+  (0002), CSS duplicado (`.kicker`, `.hero-logo`) limpiado, Telegram en
+  el contacto de `/` y `/en/`, borde mist en `.questions li` en
+  secciones claras, `grid--apps` (2x2) en «Dónde usarlos» de Garaticker,
+  y `lastmod` 2026-11-30 en el sitemap para las seis páginas tocadas.
+  Verificado con `publish.sh --no-push`: 25 páginas, 0 avisos. Kicker en
+  sentence case pendiente de Alex (opcional). Sin push.
+- 30-nov · trabajo local SEO (sin push): C-16 (regresión de H-A1: las
+  reglas 301 de `…/help/*/sitemap.xml` en `_redirects` y en
+  `build_site.sh`) y C-17 (`og:image` propia por página de producto) en
+  `check_site.py`; `seo_weekly.sh` ampliado con fetch de GSC y Bing y
+  L-06 (sitemaps sin errores vía API, credenciales solo en el venv y el
+  llavero); `seo_monthly.sh` nuevo (informe mensual desde la plantilla);
+  README documenta `publish.sh`, la Action post-deploy y los scripts
+  SEO. Verificado con `publish.sh --no-push` y `check_site.py --live`.
 - 24-nov · Vibe, con el sí de Alex vía Gestión: los 4 commits locales
   (f278f0b, 4d6c1b1, 67287e8, a16f457) aplastados en uno según la 0003
   conservando el trailer de Claude y publicados en `456ac08` (push a
@@ -143,15 +165,6 @@
   checks»); de momento se lanza a mano con `workflow_dispatch` y el
   post-deploy queda cubierto por `publish.sh` en el push. Valorar
   añadir un `schedule` como red de seguridad.
-- [ ] **Favicon con la G en `/garaticker/help/`** (petición de Marca,
-  23-nov): la ayuda se genera en el repo de Garaticker y se copia con
-  `sync_garaticker.sh help`. La sesión Garaticker investigó el 24-nov
-  (turno allí: Claude): el cambio es en sus `zensical.help-es/en.toml`
-  (`favicon` y `logo` a `assets/brand-garaticker/`) más el mapeo de su
-  `scripts/sync_brand.py`; el favicon propio está en
-  `brand/logos/garaticker/favicon/`. Cuando Garaticker lo publique,
-  re-sincronizar aquí con `scripts/sync_garaticker.sh help` y subir con
-  el sí de Alex.
 - [ ] **Panel de Tabaibi:** Tabaibi avisó el 25-nov (vía Gestión):
   promote stable `9ca6005` hecho y verificado, panel en producción.
   Borrar el A temporal `tabaibi-panel-new` cuando Tabaibi cierre los
@@ -160,6 +173,14 @@
   borrar el A de `tabaibi-panel` y crear el CNAME
   `tabaibi-panel.sanchesque.com.alex-s8yt.dns.northflank.app` (sin
   proxy, TTL 60).
+- [ ] **DMARC a `reject` hacia el 12-dic:** desde el 28-nov `_dmarc`
+  es `v=DMARC1; p=quarantine; rua=mailto:hello@sanchesque.com`
+  (registro `d0b50e1b…` de la zona `04cb72bf…`, TTL 300). Solo envía
+  Proton; en el estudio no hay código ni servicio de boletines que mande
+  como @sanchesque.com. Si los informes DMARC de `hello@` (en Proton)
+  siguen limpios, pasar a `p=reject` con el sí de Alex en este chat.
+  Vuelta atrás: `p=none`. Un futuro servicio de boletines (P-6) tiene
+  que firmar DKIM con el dominio antes de enviar.
 - [ ] **Paso 9 (Alex), ventana abierta el 27-nov, hasta el 4-dic:**
   desactivar GitHub Pages sin borrar su TXT y activar DNSSEC (el DS se
   pone en IONOS con la clave de su API). Después, revocar la clave de

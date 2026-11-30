@@ -84,10 +84,26 @@ nuevo, partir de ahí y no redibujar el símbolo.
   `site/internal/`. Las copias no se editan aquí
 - `scripts/check_site.py`: antes de subir; busca rayas, enlaces internos
   rotos, páginas sin su versión en `/en/` y páginas que faltan en el
-  sitemap. Con `_site` como argumento revisa lo que se publica
+  sitemap, más los chequeos SEO C-01..C-17 y avisos W-01..W-04. Con
+  `_site` como argumento revisa lo que se publica (incluye C-16, que
+  exige las reglas 301 de `…/help/*/sitemap.xml` en `_redirects`). Con
+  `--live` corre los chequeos en vivo L-01..L-05 contra la web en
+  producción
 - `scripts/build_site.sh`: copia en `_site/` solo lo que se publica (una
   lista cerrada). Lo usa la Action; `README.md`, `HANDOFF.md` y los
   scripts internos no salen. Un archivo público nuevo se añade aquí
+- `scripts/publish.sh`: pipeline local de publicación (check del repo,
+  build, check de `_site`, push, espera del run «Push on master» de
+  Workers Builds vía `gh` y check `--live`); guarda la salida en
+  `logs/`. Con `--no-push` solo comprueba y construye. El push necesita
+  el sí de Alex en el chat de la sesión
+- `scripts/seo_weekly.sh` y `scripts/seo_monthly.sh`: rastreo semanal
+  (checks en vivo + GSC/Bing vía API, L-06) e informe mensual de la
+  subsesión «Sanchesque.com · SEO»; guardan sus datos en `docs/seo/`
+- `.github/workflows/post-deploy.yml`: repite `check_site.py --live`
+  tras «Push on master» en `master` y falla si L-01..L-05 no pasan;
+  también se lanza a mano con workflow_dispatch (el trigger
+  `workflow_run` no engancha con los runs «dynamic» de Workers Builds)
 
 ## Despliegue
 
@@ -95,7 +111,8 @@ Cloudflare Workers con archivos estáticos (decisión 0014), sin script de
 Worker. Workers Builds publica con cada push a `master`: construye
 `_site/` con `scripts/build_site.sh`, lo revisa con
 `check_site.py _site` y despliega con `npx wrangler deploy`. Solo se
-sirve `_site/`.
+sirve `_site/`. En local se publica con `scripts/publish.sh` (mismo
+pipeline más la espera del despliegue y los checks en vivo).
 
 - `wrangler.jsonc`: nombre `sanchesque-website`, carpeta `_site`,
   dominios `sanchesque.com` y `www.sanchesque.com` (una regla de la zona
