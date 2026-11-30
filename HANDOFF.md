@@ -92,6 +92,14 @@
   copiado por `sync_brand.sh`). La ayuda lo cambia en su tema
   (`docs-theme/main.html`); Garaticker lo hizo y el 24-nov se trajo
   con `sync_garaticker.sh help` (14 páginas, solo imagen y alt).
+- 30-nov · Vibe, con el sí de Alex escrito en esta conversación
+  («sube todo»): los cinco commits locales aplastados en `eac6012`
+  (0003, trailers conservados) y publicados con `scripts/publish.sh`:
+  push, run «Push on master» `completed success`, `check_site.py
+  --live` ok (25 páginas, 0 avisos, L-01..L-05). Comprobado en vivo:
+  sin `step-num` en `/`, `grid--apps` en Garaticker, `lastmod`
+  2026-11-30 en el sitemap, h1 sin `<br>`. Brand `6369a73` sincronizado
+  con `sync_brand.sh`: las copias del site no cambian (C-15 ok).
 - 30-nov · Vibe, segunda orden de Alex vía Gestión (sin push): revisión
   de diseño aplicada en local: sin `.step-num` en los servicios de `/`
   y `/en/` (se conservan en «Cómo funciona»), `<br>` fuera de los h1
