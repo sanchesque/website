@@ -51,10 +51,11 @@ if KEY=$(security find-generic-password -s "bing-webmaster-api-key" -w 2>/dev/nu
   mkdir -p "docs/seo/bing-$D"
   for feed in "https://sanchesque.com/sitemap.xml" "https://sanchesque.com/garaticker/help/sitemap.xml" "https://sanchesque.com/en/garaticker/help/sitemap.xml"; do
     F=$(printf '%s' "$feed" | python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.stdin.read(),safe=''))")
-    curl -s --max-time 20 "https://ssl.bing.com/webmaster/api.svc/json/GetFeedDetails?siteUrl=$SU&feedUrl=$F&apikey=$K" \
+    # the key goes to curl on stdin (printf is a builtin), never in argv where ps shows it
+    printf 'url = "%s"\n' "https://ssl.bing.com/webmaster/api.svc/json/GetFeedDetails?siteUrl=$SU&feedUrl=$F&apikey=$K" | curl -s --max-time 20 -K - \
       -o "docs/seo/bing-$D/$(printf '%s' "$feed" | md5sum | cut -c1-6).json"
   done
-  curl -s --max-time 20 "https://ssl.bing.com/webmaster/api.svc/json/GetRankAndTrafficStats?siteUrl=$SU&apikey=$K" \
+  printf 'url = "%s"\n' "https://ssl.bing.com/webmaster/api.svc/json/GetRankAndTrafficStats?siteUrl=$SU&apikey=$K" | curl -s --max-time 20 -K - \
     -o "docs/seo/bing-$D/rank.json"
   unset KEY K SU F
   # L-06: feeds de Bing en Success

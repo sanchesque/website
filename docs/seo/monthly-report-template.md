@@ -1,7 +1,7 @@
 # Plantilla de informe mensual SEO · sanchesque.com
 
 Subsesión «Sanchesque.com · SEO». Una copia por mes, con fecha:
-`docs/seo/monthly-AAAA-MM-DD.md`. Cada informe lleva **fecha y, si hubo
+`docs/seo/monthly-AAAA-MM.md`. Cada informe lleva **fecha y, si hubo
 despliegue desde el anterior, su hash** (convención en `HANDOFF.md`).
 
 ## Cabecera

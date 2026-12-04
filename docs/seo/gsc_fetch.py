@@ -87,7 +87,7 @@ def main():
 
     impr = sum(r.get("impressions", 0) for r in rows)
     clicks = sum(r.get("clicks", 0) for r in rows)
-    print(f"guardado en {OUT}/: sitemaps={len(sitemaps.get('sitemap', []))}, "
+    print(f"guardado en docs/seo/{OUT.name}/: sitemaps={len(sitemaps.get('sitemap', []))}, "
           f"analytics filas={len(rows)} (impresiones={impr}, clics={clicks})")
 
 

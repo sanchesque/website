@@ -10,7 +10,7 @@ M=$(date -u +%Y-%m)
 out="docs/seo/monthly-$M.md"
 hash=$(git log -1 --format='%h' origin/master 2>/dev/null || git log -1 --format='%h')
 live=$(ls docs/seo/live-*.txt 2>/dev/null | sort | tail -1)
-sed -e "s/AAAA-MM-DD/$D/g" -e "s/AAAA-MM/$M/g" \
+sed -e "s/^# Plantilla de informe mensual SEO/# Informe mensual SEO $M/" -e "s/AAAA-MM-DD/$D/g" -e "s/AAAA-MM/$M/g" \
     -e "s/hash(es) de \`master\`/hash de \`origin\/master\`: \`$hash\`/" \
     -e "s|salidas en \`docs/seo/live-\*.txt\`|última: \`$live\`|" \
     docs/seo/monthly-report-template.md > "$out"

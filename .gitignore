@@ -7,3 +7,6 @@ logs/
 docs/seo/bing-*/
 docs/seo/gsc-*/
 docs/seo/**/*.json
+
+# Python bytecode
+__pycache__/

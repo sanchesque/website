@@ -3,6 +3,8 @@
 # scripts/check_site.py against https://sanchesque.com and fail the run
 # if any of them fails. It can also be triggered by hand after a manual
 # deploy (Actions tab, "Post-deploy live checks", Run workflow).
+# The daily schedule is a safety net: workflow_run does not fire for the
+# "dynamic" runs of Workers Builds (seen on 25-nov).
 # No secrets needed: it only reads the public site.
 name: Post-deploy live checks
 
@@ -12,6 +14,8 @@ on:
     types: [completed]
     branches: [master]
   workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * *"
 
 permissions:
   contents: read
@@ -19,7 +23,7 @@ permissions:
 jobs:
   live-checks:
     if: >
-      github.event_name == 'workflow_dispatch' ||
+      github.event_name != 'workflow_run' ||
       github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
