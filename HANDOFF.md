@@ -19,10 +19,19 @@
 
 ## Hecho
 
+- 4-dic · Claude, con el sí de Alex (paso 9): GitHub Pages desactivado
+  en `sanchesque/website` (el TXT `_github-pages-challenge-sanchesque`
+  sigue); la web da 200. DNSSEC activado en Cloudflare (`pending`, DS
+  comprobado a mano). `npx wrangler logout` hecho (Garaticker avisado:
+  su Worker `share` necesitará `wrangler login`). Cifras de tráfico de
+  SEO fuera del repo (Alex): ahora en `docs/seo/metrics-*.md`, ignorado.
 - 4-dic · Claude, con el sí de Alex: la Action «Post-deploy live
   checks» corre también cada día a las 06:17 UTC (red de seguridad,
   porque `workflow_run` no salta con los runs «dynamic» de Workers
-  Builds); `__pycache__/` en `.gitignore`.
+  Builds); `__pycache__/` en `.gitignore`. Publicado en `dacf0fa`,
+  comprobado en vivo; primera ejecución manual de la Action en verde.
+  Borrada la rama local `backup/pre-rewrite-2026-11-27` y purgado
+  `0443345` de este clon (en GitHub sigue hasta que lo purgue Support).
 - 3-dic · Claude, notas de SEO sobre lo del 30-nov: la key de Bing va a
   curl por stdin (`-K -`), no en la línea de órdenes; el informe mensual
   se llama `monthly-AAAA-MM.md` y su título ya no dice «Plantilla»;
@@ -195,11 +204,15 @@
   siguen limpios, pasar a `p=reject` con el sí de Alex en este chat.
   Vuelta atrás: `p=none`. Un futuro servicio de boletines (P-6) tiene
   que firmar DKIM con el dominio antes de enviar.
-- [ ] **Paso 9 (Alex), ventana abierta el 27-nov, hasta el 4-dic:**
-  desactivar GitHub Pages sin borrar su TXT y activar DNSSEC (el DS se
-  pone en IONOS con la clave de su API). Después, revocar la clave de
-  IONOS y `npx wrangler logout`. Lo ejecuta Alex en el chat de esta
-  sesión, con su sí por paso (aviso de Gestión, 27-nov-2026).
+- [ ] **Paso 9, lo que queda (Alex, panel de IONOS):** DNSSEC está
+  activado en Cloudflare desde el 4-dic, en estado `pending` hasta que
+  el registro tenga el DS. La API de IONOS lo rechaza porque el dominio
+  tiene Domain Guard (`DOMAIN_LOCKED`). En el panel: DS
+  `sanchesque.com. 3600 IN DS 2371 13 2 E25E32A86643CD049FD626E7A117588F24C0E284177E5FCAAFDB6FE718AEECAA`
+  (o la clave: flags 257, protocolo 3, algoritmo 13). Después,
+  comprobar `dig +short DS sanchesque.com` y que Cloudflare pase a
+  `active`, y revocar la clave de la API de IONOS. Vuelta atrás si algo
+  deja de resolver: quitar el DS en IONOS.
 - [ ] **Hacia el 7-dic, 404 de Googlebot:** la causa era H-A1 (los 12
   `…/help/*/sitemap.xml`, último 404 el 21-nov), resuelta en `456ac08`.
   Comprobar en el informe de diciembre que el porcentaje baja.
@@ -241,7 +254,7 @@ Ninguna. La protección de dominio de IONOS no hace falta (Alex,
 - Clave de IONOS: en el llavero (`ionos-dns-api`), se lee solo en línea
   y nunca se imprime. Puede escribir en todas las zonas: no tocar
   `erasmuswork.com`, `fontelabakery.com` ni `novalchem.com`.
-- `wrangler login` tiene sesión OAuth en este Mac
+- `wrangler login` tenía sesión OAuth en este Mac (cerrada el 4-dic)
   (`cloudflare-sticker@sanchesque.com`); `npx wrangler logout` al
   cerrar el paso 9.
 - `github-profile/`: limpio, `89d9454` en origin, nada en marcha.

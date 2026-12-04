@@ -85,10 +85,8 @@ def main():
         body={"inspectionUrl": "https://sanchesque.com/", "siteUrl": SITE}).execute()
     (OUT / "urlinspection-root.json").write_text(json.dumps(insp, indent=2, ensure_ascii=False))
 
-    impr = sum(r.get("impressions", 0) for r in rows)
-    clicks = sum(r.get("clicks", 0) for r in rows)
     print(f"guardado en docs/seo/{OUT.name}/: sitemaps={len(sitemaps.get('sitemap', []))}, "
-          f"analytics filas={len(rows)} (impresiones={impr}, clics={clicks})")
+          f"analytics filas={len(rows)}")  # traffic figures stay in the ignored JSON (repo is public)
 
 
 if __name__ == "__main__":

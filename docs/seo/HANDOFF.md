@@ -42,7 +42,7 @@ Entrada de la madre: `admin/web-backlog.md`.
   `~/.secrets/gsc-sa.json` (600), añadida como propietaria de la
   propiedad de dominio `sc-domain:sanchesque.com`; primer fetch OK en
   `gsc-2026-11-25.md` + JSON en `gsc-2026-11-25/` (3 sitemaps sin
-  errores, 39 impresiones y 1 clic en nov, `/` indexada PASS). La lista
+  errores, tráfico en `metrics-*.md`, `/` indexada PASS). La lista
   de 404 (P-1) solo sale de la web de SC y ya se exportó aparte.
 - 25-nov · **Search Console API preparada:** librerías instaladas con
   el sí de Alex en `~/.venvs/gsc` (venv fuera del repo;
@@ -54,8 +54,8 @@ Entrada de la madre: `admin/web-backlog.md`.
   como propietaria en Search Console.
 - 25-nov · **Bing Webmaster Tools vía API** (P-3 resuelto): sitio
   verificado; 3 sitemaps en Success con 22 URL (8+7+7), el principal
-  releído el 22-nov y los de la ayuda desde el 15-nov; 1 impresión
-  (13-nov), 0 clics; rastreo en ritmo normal. Informe en
+  releído el 22-nov y los de la ayuda desde el 15-nov; tráfico en
+  `metrics-*.md`; rastreo en ritmo normal. Informe en
   `bing-2026-11-25.md` con los JSON brutos en `bing-2026-11-25/`. La key
   se leyó del llavero en variable, sin imprimirla ni guardarla.
 - 25-nov · Por orden de Alex (24-nov, vía Gestión): plantilla de informe
@@ -81,7 +81,7 @@ Entrada de la madre: `admin/web-backlog.md`.
   `bing-2026-11-25.md`. **P-1 a P-3 cerrados.**
 - 30-nov · Estado verificado sin Alex (`state-2026-11-30.md`): live
   0/0, L-01..L-05 pasan; H-A1 con 301 y fix en origen; GSC 3 sitemaps
-  sin errores, 65 impr./2 clics, todas las URL inspeccionadas PASS
+  sin errores, todas las URL inspeccionadas PASS
   indexadas (las 3 «sin indexar» del 25-nov ya indexadas); Bing OK.
 - **F-404 (hacia el 7-dic):** vigilar si baja el 21 % de 404 de
   Googlebot; F-HA1, unas 2-3 semanas tras `456ac08`.
@@ -100,19 +100,22 @@ Entrada de la madre: `admin/web-backlog.md`.
   `scripts/seo_monthly.sh` nuevo (genera `monthly-AAAA-MM.md` desde la
   plantilla con hash de `origin/master` y último `live-*.txt`).
   Verificado el 30-nov: repo, `_site` y `--live` en 0 errores/0 avisos;
-  `seo_weekly.sh` exit 0 con GSC (65 impr., 2 clics) y Bing OK.
+  `seo_weekly.sh` exit 0 con GSC y Bing OK.
   L-06 quedó en `seo_weekly.sh` porque necesita credenciales.
 - 30-nov · Refresco de estado: `seo_weekly.sh` a mano →
   `live-2026-11-30.txt` (25 páginas, **0 avisos**, L-01 a L-05 pasan;
   W-01 y C-07 ya no avisan tras `0d45ee7` y `0a1623b`); GSC vía API →
   `gsc-2026-11-30/` (3 sitemaps descargados el 25/27/30-nov, 0 errores;
-  65 impresiones y 2 clics en nov, posición media bajando a ~7; `/`
-  PASS indexada); Bing vía API (sitemap principal releído el 27-nov,
-  1 impresión). H-A1 tiene ya fix en origen (`0d45ee7`) y H-B3 cerrado.
+  tráfico en `metrics-*.md`; `/`
+  PASS indexada); Bing vía API (sitemap principal releído el 27-nov). H-A1 tiene ya fix en origen (`0d45ee7`) y H-B3 cerrado.
 
 ## Reglas
 
 - Nada se publica sin el sí de Alex en el chat de la sesión madre.
+- **Cifras de tráfico solo en disco (Alex, 4-dic):** impresiones, clics,
+  CTR y posición de Search Console y Bing van en
+  `docs/seo/metrics-AAAA-MM-DD.md` (ignorado por git); los informes que
+  se suben solo dicen si hay errores o avisos y apuntan ahí.
 - Convenciones de fecha+hash, arriba.
 - **Aviso en cascada de Gestión (2026-11-27, cambio de AGENTS.md por
   Alex), confirmado:** (1) nunca tocar ramas `claude/*` ni

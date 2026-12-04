@@ -7,6 +7,8 @@ logs/
 docs/seo/bing-*/
 docs/seo/gsc-*/
 docs/seo/**/*.json
+# Search Console and Bing traffic figures stay local (Alex, 4-dic)
+docs/seo/metrics-*.md
 
 # Python bytecode
 __pycache__/
