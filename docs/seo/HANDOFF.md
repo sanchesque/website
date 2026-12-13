@@ -81,8 +81,8 @@ Entrada de la madre: `admin/web-backlog.md`.
     cambian algo fuera del repo, así que primero el sí de Alex en el
     chat de la madre.
 
-- **H-M4:** PageSpeed o Lighthouse otro día (o `npx lighthouse` con el
-  sí de Alex); si la ayuda pasa de 2,5 s de LCP, llevarlo a Garaticker.
+- **H-M4: cerrado el 13-dic** por la madre con Lighthouse headless
+  (`pagespeed-2026-12-13.md`): todas las URL en 98-100, CLS ≤ 0,002.
 - **P-4:** Alex, en Search Console (mejoras/datos estructurados y CWV).
   **P-1 ya está hecho** (25-nov): la lista de 404 confirma H-A1 (los 12
   `…/help/*/sitemap.xml`, últimos 404 el 21-nov) más favicons de la
@@ -94,6 +94,12 @@ Entrada de la madre: `admin/web-backlog.md`.
   0/0, L-01..L-05 pasan; H-A1 con 301 y fix en origen; GSC 3 sitemaps
   sin errores, todas las URL inspeccionadas PASS
   indexadas (las 3 «sin indexar» del 25-nov ya indexadas); Bing OK.
+- 13-dic · Solo monitorización (orden de Alex vía Gestión):
+  `state-2026-12-13.md` (live 0/0 y L-01..L-05 OK; ayuda: 17/18 URL
+  indexadas, `/en/garaticker/help/telegram/` aún desconocida para
+  Google; tráfico en `metrics-2026-12-13.md`; H-M4 con medidas propias de
+  las 5 URL, TTFB 96-222 ms; informe mensual de noviembre cerrado en
+  `monthly-2026-11.md`).
 - **F-404 (recordatorio del 7-dic, ejecutado el 9-dic UTC):**
   monitorización hecha en `state-2026-12-09.md`: live 0/0, L-01..L-05
   pasan, las antiguas URL 404 dan 301 (H-A1 cerrado en web y origen);

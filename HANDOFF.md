@@ -19,6 +19,11 @@
 
 ## Hecho
 
+- 13-dic · Revisados y commit local de los cambios de SEO del 13-dic
+  (estado, informe de noviembre, H-M4 cerrado). Cifras de tráfico
+  movidas a `docs/seo/metrics-2026-12-13.md`; exports de GSC y Bing
+  ignorados por git.
+
 - 10-dic · DMARC a `p=reject` (sí de Alex en este chat), registro
   `d0b50e1b…`, TTL 300, tras el informe limpio de Google del 9-dic.
   Vuelta atrás: `p=quarantine` o `p=none`. Un servicio nuevo que envíe

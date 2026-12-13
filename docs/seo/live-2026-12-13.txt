@@ -1,0 +1,2 @@
+ok: 25 pages checked, 0 warnings, live checks L-01..L-05 passed
+guardado en docs/seo/gsc-2026-12-13/: sitemaps=3, analytics filas=41
