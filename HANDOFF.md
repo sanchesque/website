@@ -19,6 +19,22 @@
 
 ## Hecho
 
+- 10-dic · DMARC a `p=reject` (sí de Alex en este chat), registro
+  `d0b50e1b…`, TTL 300, tras el informe limpio de Google del 9-dic.
+  Vuelta atrás: `p=quarantine` o `p=none`. Un servicio nuevo que envíe
+  como @sanchesque.com tiene que firmar DKIM antes.
+
+- 10-dic · Aviso de Gestión: `admin/web-backlog.md` al día (vigilancias,
+  hecho, pendiente de Alex), lo de SEO en su HANDOFF, `check_site.py`
+  y `--live` en 0 avisos. Nada más se puede hacer sin el sí de Alex.
+
+- 9-dic · F-404 cerrado: el export de rastreo del 9-dic tiene los
+  mismos 404 que el 25-nov y ninguno después del 21-nov; el % no baja
+  porque Google casi no ha rastreado desde entonces
+  (`docs/seo/coverage-2026-12-09.md`). Exports sobrantes de `admin/seo/`
+  a la papelera (Alex). Firma de correo: existe en
+  `brand/email/signatures/`; consulta a Marca en su Entrada.
+
 - 4-dic · Claude, con el sí de Alex (paso 9): GitHub Pages desactivado
   en `sanchesque/website` (el TXT `_github-pages-challenge-sanchesque`
   sigue); la web da 200. DNSSEC activado en Cloudflare (`pending`, DS
@@ -196,28 +212,31 @@
   borrar el A de `tabaibi-panel` y crear el CNAME
   `tabaibi-panel.sanchesque.com.alex-s8yt.dns.northflank.app` (sin
   proxy, TTL 60).
-- [ ] **DMARC a `reject` hacia el 12-dic:** desde el 28-nov `_dmarc`
-  es `v=DMARC1; p=quarantine; rua=mailto:hello@sanchesque.com`
-  (registro `d0b50e1b…` de la zona `04cb72bf…`, TTL 300). Solo envía
-  Proton; en el estudio no hay código ni servicio de boletines que mande
-  como @sanchesque.com. Si los informes DMARC de `hello@` (en Proton)
-  siguen limpios, pasar a `p=reject` con el sí de Alex en este chat.
-  Vuelta atrás: `p=none`. Un futuro servicio de boletines (P-6) tiene
-  que firmar DKIM con el dominio antes de enviar.
 - [ ] **Paso 9, lo que queda (Alex, panel de IONOS):** DNSSEC está
   activado en Cloudflare desde el 4-dic, en estado `pending` hasta que
   el registro tenga el DS. La API de IONOS lo rechaza porque el dominio
-  tiene Domain Guard (`DOMAIN_LOCKED`). En el panel: DS
+  tiene Domain Guard (`DOMAIN_LOCKED`). Con Domain Guard desactivado en
+  el panel, la API aceptó la clave dos veces (202, 4-dic) pero no la
+  aplicó: sigue `domainGuardEnabled: true`, `dnsSecEnabled: false` y sin
+  DS en `.com` tras 60 min. En el panel (Servidor DNS → DNSSEC) da
+  error de sistema; Alex lo reintenta el 5-dic. El 9-dic sigue sin DS
+  en `.com` (recordado a Alex); el panel sigue fallando y Alex llama
+  a IONOS. En el panel: DS
   `sanchesque.com. 3600 IN DS 2371 13 2 E25E32A86643CD049FD626E7A117588F24C0E284177E5FCAAFDB6FE718AEECAA`
   (o la clave: flags 257, protocolo 3, algoritmo 13). Después,
   comprobar `dig +short DS sanchesque.com` y que Cloudflare pase a
   `active`, y revocar la clave de la API de IONOS. Vuelta atrás si algo
   deja de resolver: quitar el DS en IONOS.
-- [ ] **Hacia el 7-dic, 404 de Googlebot:** la causa era H-A1 (los 12
-  `…/help/*/sitemap.xml`, último 404 el 21-nov), resuelta en `456ac08`.
-  Comprobar en el informe de diciembre que el porcentaje baja.
 - [ ] **GIPHY (D-07):** cuando apruebe el canal de marca, volver a poner
   sus enlaces en el pie, `sameAs`, la página de Garaticker y el perfil.
+
+- [ ] **Aviso legal y norma de Marca (9-dic):** `brand/conventions.md`
+  prohíbe mostrar dirección postal o NIF, pero `legal/` promete publicar
+  razón social, NIF y domicilio al constituir la sociedad, y la LSSI
+  (art. 10) los exige en el aviso legal. Hoy la web no muestra ninguno.
+  Alex (9-dic): revisa él si hace falta el domicilio; cree que basta
+  el NIF cuando exista la sociedad. Hasta entonces no se publica ningún
+  dato del titular ni se toca `legal/`.
 
 ## Preguntas abiertas
 

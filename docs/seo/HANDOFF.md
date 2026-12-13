@@ -70,6 +70,17 @@ Entrada de la madre: `admin/web-backlog.md`.
 
 ## Falta
 
+- **De la madre (10-dic):**
+  - F-404 cerrado el 9-dic con el export de rastreo de Alex
+    (`coverage-2026-12-09.md`); en el informe de diciembre basta citarlo.
+  - Las cifras de tráfico de `state-2026-12-09.md` y de esta línea F-404
+    se movieron a `metrics-2026-12-09.md` (regla del 4-dic): las cifras
+    nunca en archivos versionados.
+  - Reenviar a Bing los dos sitemaps de la ayuda (`SubmitFeed`, sin
+    releer desde el 15-nov) y programar el rastreo semanal: los dos
+    cambian algo fuera del repo, así que primero el sí de Alex en el
+    chat de la madre.
+
 - **H-M4:** PageSpeed o Lighthouse otro día (o `npx lighthouse` con el
   sí de Alex); si la ayuda pasa de 2,5 s de LCP, llevarlo a Garaticker.
 - **P-4:** Alex, en Search Console (mejoras/datos estructurados y CWV).
@@ -83,8 +94,12 @@ Entrada de la madre: `admin/web-backlog.md`.
   0/0, L-01..L-05 pasan; H-A1 con 301 y fix en origen; GSC 3 sitemaps
   sin errores, todas las URL inspeccionadas PASS
   indexadas (las 3 «sin indexar» del 25-nov ya indexadas); Bing OK.
-- **F-404 (hacia el 7-dic):** vigilar si baja el 21 % de 404 de
-  Googlebot; F-HA1, unas 2-3 semanas tras `456ac08`.
+- **F-404 (recordatorio del 7-dic, ejecutado el 9-dic UTC):**
+  monitorización hecha en `state-2026-12-09.md`: live 0/0, L-01..L-05
+  pasan, las antiguas URL 404 dan 301 (H-A1 cerrado en web y origen);
+  GSC 3 sitemaps sin errores (cifras en `metrics-2026-12-09.md`); Bing OK. El % oficial
+  de 404 solo sale del export manual de Alex (P-1 re-run) en Search
+  Console.
 - **H-M3, H-B3, H-B6, H-B7 y el origen de H-A1:** a Garaticker por su
   Entrada.
 - **D-07 (GIPHY) y `/social/`:** bloqueados en la madre (Fase 1).
