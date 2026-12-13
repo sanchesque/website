@@ -134,6 +134,15 @@
   copiado por `sync_brand.sh`). La ayuda lo cambia en su tema
   (`docs-theme/main.html`); Garaticker lo hizo y el 24-nov se trajo
   con `sync_garaticker.sh help` (14 páginas, solo imagen y alt).
+- 13-dic · Vibe, orden de Alex vía Gestión (sin push, sin tocar
+  Cloudflare/IONOS/producción): H-M4 cerrado con Lighthouse local
+  (las 7 URL restantes en 98-100, ver `docs/seo/pagespeed-2026-12-13.md`);
+  feeds de Bing verificados en Success vía GetFeedDetails (el ping de
+  sitemap da 410 y SubmitSitemap ya no existe, ver
+  `docs/seo/bing-feeds-2026-12-13.md`); limpieza ok (gitignore cubre
+  raw exports, métricas, logs, _site, __pycache__). Publicados
+  `7242bde` con el «si» de Alex en esta conversación: desplegado y
+  L-01..L-05 en verde.
 - 30-nov · Vibe, con el sí de Alex escrito en esta conversación
   («sube todo»): los cinco commits locales aplastados en `eac6012`
   (0003, trailers conservados) y publicados con `scripts/publish.sh`:
