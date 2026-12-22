@@ -9,7 +9,7 @@ por Cloudflare Workers en [sanchesque.com](https://sanchesque.com/) y
 Fuente de verdad: el repo `sanchesque/brand` (`DESIGN.md`, tokens y
 logos). Esta web solo sirve copias generadas. Resumen operativo:
 
-- **Marca:** Sanchesque Studios: estudio creativo digital con base en
+- **Marca:** Sanchesque Studios: estudio de tecnología creativa con base en
   las Islas Canarias. Voz: creativa, clara, cercana y segura.
 - **Idea central:** creatividad con carácter propio.
 - **Logotipo:** símbolo orgánico que recuerda a una chola, o un skate
