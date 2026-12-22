@@ -3,6 +3,9 @@
 // the English alternate, so no flash and no analytics hit on this page.
 (function () {
   try {
+    // A link followed from inside the site (help pages, 404, language switch
+    // in a new tab) is a deliberate choice of Spanish: never bounce it.
+    if (document.referrer.startsWith(location.origin + "/")) return;
     if (location.hash || localStorage.getItem("lang") !== "en") return;
     var alt = document.querySelector('link[rel="alternate"][hreflang="en"]');
     // Path only, so previews and localhost stay on their own host.

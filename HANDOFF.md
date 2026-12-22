@@ -19,6 +19,31 @@
 
 ## Hecho
 
+- 22-dic · `ba856b6` (sin subir): Tabaibi «en español, en inglés y
+  pronto en más idiomas» y Garaticker «También habrá paquetes en
+  Telegram y en Signal», es y en (Alex vía Gestión: expectativa sin
+  contradicción). Ayuda sincronizada desde Garaticker `3ec872f` (app
+  «muy pronto», GIPHY en futuro). Todo en un commit, pendiente del sí de
+  Alex.
+- 22-dic · Revisión externa integrada en master por fast-forward
+  (`a533b22`..`96644f6`, revisados: `dec4768` respeta el inglés
+  guardado salvo al llegar desde un enlace interno). Además `cff15bf`
+  (cabecera estática con alto ≤ 500 px; 404 general contada) y
+  `4c17735` (sync de la ayuda: «¿Qué datos guardan?»). Textos 1, 2, 3,
+  5 y 7 no, por decisión de Alex. Worktree y rama borrados (0022).
+  `check_site` en `_site`: 25 páginas, 0 avisos. Sin subir.
+- 22-dic · Limpieza (Alex vía Gestión): `.DS_Store`, `.wrangler/` y
+  `_site/` (2,6 MB, todo ignorado y regenerable) a la Papelera
+  (`website-cleanup-2026-12-22`); `build_site.sh` y `check_site.py`
+  (repo y `_site`) siguen en 0 avisos. Propuesto a Alex, sin borrar:
+  logs de `publish.sh`, exports crudos de GSC/Bing, `metrics-*.md` y el
+  brief cerrado `modern-web-review.md`.
+
+- 22-dic · Publicado `be1c47f` (descriptor 0025 y Telegram en
+  `/garaticker/`) con el sí de Alex en este chat; `publish.sh` ok, live
+  0 avisos, títulos nuevos comprobados en vivo. Perfil de GitHub
+  `91be2b9` subido. SEO: vigilar impresiones con el título nuevo.
+
 - 22-dic · Decisión 0025 en local, sin publicar: «estudio de tecnología
   creativa» / «creative technology studio» en portada (title, meta, og,
   twitter, JSON-LD, kicker), legal, README y perfil de GitHub; diseño al

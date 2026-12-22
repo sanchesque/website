@@ -214,7 +214,7 @@ img { max-width: 100%; display: block; }
 /* ---------- projects ---------- */
 .project { max-width: 640px; }
 .project-head {
-  display: flex; align-items: center; justify-content: space-between;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: var(--sp-3); margin-bottom: var(--sp-3);
 }
 .project-head h3 { margin: 0; }
@@ -237,6 +237,8 @@ img { max-width: 100%; display: block; }
   align-items: flex-end; gap: var(--sp-4);
 }
 .site-footer a { color: inherit; }
+/* the ink outline is invisible on the ink footer */
+.site-footer :focus-visible { outline-color: var(--paper); }
 .footer-links { display: flex; flex-wrap: wrap; gap: var(--sp-4); align-items: center; }
 .footer-links a { display: inline-flex; align-items: center; min-height: var(--tap-min); }
 /* mist at 65 %, the dark-background mirror of --text-secondary */
@@ -245,4 +247,10 @@ img { max-width: 100%; display: block; }
 /* Windows high contrast drops backgrounds: keep buttons and badges visible */
 @media (forced-colors: active) {
   .btn, .badge-coming { border: 1px solid CanvasText; }
+}
+
+/* landscape phones: a sticky header would take a third of the screen */
+@media (max-height: 500px) {
+  .site-header { position: static; }
+  html { scroll-padding-top: 0; }
 }
