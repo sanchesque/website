@@ -108,6 +108,10 @@ Entrada de la madre: `admin/web-backlog.md`.
   Console.
 - **H-M3, H-B3, H-B6, H-B7 y el origen de H-A1:** a Garaticker por su
   Entrada.
+- 13-dic-2026 · aviso de Gestión: **H-M3 reabierto por Alex** (la ayuda
+  pública de Garaticker vuelve a mencionar GIPHY, `dcf79ca`); ninguna
+  nota de este directorio lo daba por cerrado, corregido aquí. Sigue
+  pendiente de D-07 (canal de marca aprobado en GIPHY).
 - **D-07 (GIPHY) y `/social/`:** bloqueados en la madre (Fase 1).
 - **Cron del rastreo semanal:** pendiente de programar; los
   recordatorios de fechas clave (7-dic, etc.) ya están programados
@@ -138,6 +142,21 @@ Entrada de la madre: `admin/web-backlog.md`.
   `docs/seo/metrics-AAAA-MM-DD.md` (ignorado por git); los informes que
   se suben solo dicen si hay errores o avisos y apuntan ahí.
 - Convenciones de fecha+hash, arriba.
+- **Aviso en cascada de Gestión (22-dic, decisión 0024):** en español,
+  «ustedes», nunca «vosotros», «os» ni «vuestro»; el «tú» para una
+  persona se mantiene. Pendiente de que lo confirme la subsesión.
+- **Aviso en cascada de Gestión (22-dic, decisión 0023):** hay una sesión
+  nueva, «Vídeo», que escribe solo en `video/`. Los vídeos se le piden en
+  la Entrada de `video/backlog.md`; Vídeo los produce y en la web los
+  publica Sanchesque.com, con el sí de Alex.
+  Pendiente de que lo confirme la subsesión.
+- **Aviso en cascada de Gestión (13-dic, decisión 0022):** por defecto
+  no hay worktrees: en `website/` escribe una sesión cada vez, en
+  `master`, con el turno en el traspaso. Solo si dos escriben a la vez,
+  la que llega después crea worktree y rama (`claude/<tarea>` o
+  `vibe/<tarea>`), y quien integra borra los dos al integrar.
+  SEO no escribe en ramas: **confirmado por la subsesión el 13-dic** (esta
+  subsesión solo escribe en `docs/seo/`, sin worktrees).
 - **Aviso en cascada de Gestión (2026-11-27, cambio de AGENTS.md por
   Alex), confirmado:** (1) nunca tocar ramas `claude/*` ni
   `.claude/worktrees/`; (2) nada de push/despliegue sin el sí de Alex

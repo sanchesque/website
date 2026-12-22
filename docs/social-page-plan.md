@@ -24,8 +24,10 @@ enlace que irá en la bio de Instagram (copy de Marca · Social).
    clientes» (el número no se publica ni se enlaza; aviso de Marca).
 2. **Productos sin cuentas propias:** todo va desde las cuentas del
    estudio (Alex, 24-nov). `@garaticker_bot` es solo interno y no se
-   enlaza en ningún sitio; Garaticker usa el Telegram de `@sanchesque`,
-   cuya línea en la página dice que trae sus paquetes. Tabaibi no tiene
+   enlaza en ningún sitio; `t.me/sanchesque` es para escribir al
+   estudio, no para conseguir stickers (Alex, 22-dic): su línea en la
+   página es «escríbenos por Telegram» / «message us on Telegram», y los
+   stickers están en `/garaticker/`. Tabaibi no tiene
    canal. Los dos salen en Instagram como destacados de `@sanchesque`.
 3. **GIPHY:** entra en `/social/` el mismo día que en el pie, el
    `sameAs`, la página de Garaticker y el perfil de GitHub (D-07).
@@ -43,7 +45,7 @@ enlace que irá en la bio de Instagram (copy de Marca · Social).
 | Telegram | `https://t.me/sanchesque` (ya en el pie) | Nada |
 | LinkedIn | La página de empresa aún no existe | Que exista y su URL |
 | GIPHY | Canal de marca sin aprobar | D-07 y su URL |
-| Textos | Sin escribir | Marca · Social y el sí de Alex |
+| Textos | Aprobados de nuevo por Alex el 22-dic en `brand/social/social-page-2026-11-24.md` | Nada |
 
 ## 4. Cómo se construiría
 

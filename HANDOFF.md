@@ -19,10 +19,16 @@
 
 ## Hecho
 
+- 22-dic · Entrada de Marca: `docs/social-page-plan.md` §2.2 corregido
+  (Telegram es para escribir al estudio, no para stickers) y textos de
+  `/social/` marcados como aprobados. La web no presenta Telegram como
+  vía de stickers: solo «sigue al estudio» en `/garaticker/` y el pie.
+
 - 13-dic · Revisados y commit local de los cambios de SEO del 13-dic
   (estado, informe de noviembre, H-M4 cerrado). Cifras de tráfico
   movidas a `docs/seo/metrics-2026-12-13.md`; exports de GSC y Bing
   ignorados por git.
+  Subido `a1e86a0` con el sí de Alex en este chat (13-dic).
 
 - 10-dic · DMARC a `p=reject` (sí de Alex en este chat), registro
   `d0b50e1b…`, TTL 300, tras el informe limpio de Google del 9-dic.
@@ -216,7 +222,9 @@
   `WebSite` en la portada, `docs/` y `scripts/publish.sh` dan 404.
   Pendiente: H-M3, visto bueno de Garaticker; lo de la ayuda (H-B3,
   H-B6, H-B7 y el tema), en su Entrada. P-1 cerrado (H-A1 confirmado,
-  `docs/seo/crawl-404-2026-11-25.md`). C-07 ya compara solo el texto visible de
+  `docs/seo/crawl-404-2026-11-25.md`). **H-M3 reabierto por Alex el
+  13-dic:** la ayuda pública de Garaticker vuelve a mencionar GIPHY
+  (`dcf79ca`); pendiente de D-07. C-07 ya compara solo el texto visible de
   `<main>` (27-nov): legal sin aviso.
 - [ ] **Panel de Tabaibi:** Tabaibi avisó el 25-nov (vía Gestión):
   promote stable `9ca6005` hecho y verificado, panel en producción.
@@ -259,8 +267,29 @@ Ninguna. La protección de dominio de IONOS no hace falta (Alex,
 
 ## Para quien coja el turno
 
-- **Aviso en cascada confirmado el 27-nov-2026** (cambio de AGENTS.md
-  por Alex, vía Gestión): (1) nunca ramas `claude/*` ni
+- **Aviso en cascada de Gestión (22-dic, decisión 0024):** en español,
+  «ustedes», nunca «vosotros», «os» ni «vuestro»; el «tú» para una
+  persona se mantiene. Confirmado el 22-dic; el único caso de la web
+  («¿Tenéis toallas…?» en `/tabaibi/`) corregido en local.
+- **Aviso en cascada de Gestión (22-dic, decisión 0023):** hay una sesión
+  nueva, «Vídeo», que escribe solo en `video/`. Los vídeos se le piden en
+  la Entrada de `video/backlog.md`; Vídeo los produce y en la web los
+  publica Sanchesque.com, con el sí de Alex. Confirmado el 22-dic.
+- **Aviso en cascada de Gestión (13-dic, decisión 0022):** por defecto
+  no hay worktrees: en `website/` escribe una sesión cada vez, en
+  `master`, con el turno en el traspaso. Solo si dos escriben a la vez,
+  la que llega después crea worktree y rama (`claude/<tarea>` o
+  `vibe/<tarea>`), y quien integra borra los dos al integrar.
+  Confirmado por Sanchesque.com el 13-dic; hoy no hay worktrees ni
+  ramas aparte en este repo.
+- **Aviso en cascada confirmado el 13-dic-2026** (decisión 0022, vía
+  Gestión): los worktrees solo para paralelo real y de vida corta, sin
+  worktree permanente por sesión, un `.venv` por repo, quien integra
+  borra worktree y rama, y las ramas ya integradas se borran. No afecta
+  a website/ (sin worktrees); difundido a la subsesión SEO, que
+  confirmó el 13-dic. También
+  confirmado el 27-nov (cambio de AGENTS.md por Alex, vía Gestión):
+  (1) nunca ramas `claude/*` ni
   `.claude/worktrees/`; worktree propio `vibe/<tarea>` desde la rama
   principal y comprobar `git branch --show-current` antes de escribir;
   (2) push, despliegue, Cloudflare o IONOS solo con el sí de Alex
