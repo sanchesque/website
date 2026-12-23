@@ -19,6 +19,13 @@
 
 ## Hecho
 
+- 23-dic · Línea de lugar `922/928 · 28°N 16°W` en el pie:
+  portada, legal, Garaticker (es y en) y 404; no en Tabaibi. Petición de
+  Marca (brand/DESIGN.md §7). Sí de Alex en este chat.
+- 22-dic · **Publicado `63de798`** (sí de Alex en este chat):
+  revisión externa, textos de expectativa y ayuda de Garaticker
+  `3ec872f`. `publish.sh` y `--live` en verde; textos comprobados en
+  vivo (el CDN tardó cerca de un minuto en servirlos).
 - 22-dic · `ba856b6` (sin subir): Tabaibi «en español, en inglés y
   pronto en más idiomas» y Garaticker «También habrá paquetes en
   Telegram y en Signal», es y en (Alex vía Gestión: expectativa sin
@@ -316,6 +323,13 @@ Ninguna. La protección de dominio de IONOS no hace falta (Alex,
   `vibe/<tarea>`), y quien integra borra los dos al integrar.
   Confirmado por Sanchesque.com el 13-dic; hoy no hay worktrees ni
   ramas aparte en este repo.
+- **Aviso en cascada confirmado el 22-dic-2026** (decisiones 0023, 0024
+  y 0025, vía Gestión): 0023, sesión «Vídeo» con video/; 0024, español
+  de Canarias («ustedes», nunca «vosotros»/«os»/«vuestro»); 0025,
+  «estudio de tecnología creativa» · «creative technology studio».
+  La web ya las aplicó el 22-dic (`a18bba3`, `be1c47f`, `63de798`);
+  `github-profile/` y `docs/seo/` revisados y limpios; difundido a
+  la subsesión SEO, que confirmó el 22-dic.
 - **Aviso en cascada confirmado el 13-dic-2026** (decisión 0022, vía
   Gestión): los worktrees solo para paralelo real y de vida corta, sin
   worktree permanente por sesión, un `.venv` por repo, quien integra

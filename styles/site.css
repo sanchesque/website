@@ -242,7 +242,9 @@ img { max-width: 100%; display: block; }
 .footer-links { display: flex; flex-wrap: wrap; gap: var(--sp-4); align-items: center; }
 .footer-links a { display: inline-flex; align-items: center; min-height: var(--tap-min); }
 /* mist at 65 %, the dark-background mirror of --text-secondary */
-.site-footer .soon { color: rgba(242, 242, 242, .65); }
+.site-footer .soon, .site-footer .place { color: rgba(242, 242, 242, .65); }
+/* place line (brand/DESIGN.md §7): its own row, away from links and contact */
+.site-footer .place { flex-basis: 100%; text-align: right; font-size: var(--fs-small); }
 
 /* Windows high contrast drops backgrounds: keep buttons and badges visible */
 @media (forced-colors: active) {
