@@ -19,6 +19,11 @@
 
 ## Hecho
 
+- 23-dic · Ayuda de Garaticker sincronizada desde `761e345`: solo añade
+  la línea de lugar al pie (16 páginas). Sí de Alex en este
+  chat para publicarla.
+- 23-dic · **Publicado `eb835d2`** (sí de Alex en este chat): línea de
+  lugar en el pie. `publish.sh` y `--live` en verde.
 - 23-dic · Línea de lugar `922/928 · 28°N 16°W` en el pie:
   portada, legal, Garaticker (es y en) y 404; no en Tabaibi. Petición de
   Marca (brand/DESIGN.md §7). Sí de Alex en este chat.
