@@ -19,6 +19,13 @@
 
 ## Hecho
 
+- 24-dic · Ayuda de Garaticker sincronizada desde `3bb8c1c`: la lupa de
+  móvil es un botón de verdad, sin aviso de axe (`b19804f` se descartó:
+  dos buscadores en escritorio). Probado en Chromium, Firefox y el
+  WebKit de macOS. Sí de Alex en este chat.
+- 24-dic · **Publicado `8a5184f`** (sí de Alex en este chat): ayuda de
+  Garaticker con los arreglos del buscador. `--live` en verde y la ayuda
+  en vivo idéntica a la del repo.
 - 24-dic · Ayuda de Garaticker sincronizada desde `8acb6f7`: la lupa se
   alcanza con Tab en móvil y la FAQ dice «privacidad» / «privacy».
   Probado en Chromium con la CSP real. Sí de Alex en este chat.

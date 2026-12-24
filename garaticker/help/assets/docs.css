@@ -77,3 +77,9 @@ html .md-footer-meta.md-typeset a:not(:focus, :hover) {
   min-width: 24px; min-height: 24px;
 }
 .md-nav__link, .md-select__link { min-height: 24px; }
+
+/* The narrow-screen search button (main.html) has no for= attribute, so the
+   theme's own wide-screen rule does not hide it: hide it here. */
+@media screen and (min-width: 60em) {
+  .md-header__button.search-toggle { display: none; }
+}

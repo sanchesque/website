@@ -481,11 +481,12 @@
       
     <script>
     document.querySelectorAll('label.md-header__button[for="__search"]').forEach(function (l) {
-      l.tabIndex = 0;
-      l.setAttribute("role", "button");
-      l.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); l.click(); }
-      });
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = l.className + " search-toggle";
+      b.innerHTML = l.innerHTML;
+      b.addEventListener("click", function () { document.getElementById("__search").click(); });
+      l.replaceWith(b);
     });
   </script>
   
