@@ -19,6 +19,15 @@
 
 ## Hecho
 
+- 24-dic · Prueba en Firefox 162 y en el WebKit de macOS (encargo de
+  Gestión): 25 direcciones a 320, 375 y 1280 px, sin
+  desbordes, fallos de axe ni errores. `/social/`: teclado, foco,
+  encabezados y nombres correctos. Arreglos: botones sin
+  transición con movimiento reducido y `WebSite` en es y en.
+  Sin probar: iPhone real y lector de pantalla; Safari en el simulador,
+  solo a medias. Sí de Alex en este chat para publicar.
+- 24-dic · **Publicado `236ef32`** (sí de Alex en este chat): página
+  `/social/`. `publish.sh` y `--live` en verde.
 - 24-dic · Página `/social/` y `/en/social/`: Instagram,
   Telegram y LinkedIn con los textos aprobados, enlace «Redes» /
   «Social» en todos los pies, LinkedIn en el `sameAs`, sitemap y

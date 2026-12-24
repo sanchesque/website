@@ -174,8 +174,9 @@ img { max-width: 100%; display: block; }
   display: inline-flex; align-items: center; justify-content: center;
   min-height: var(--tap-min); padding: 0 var(--sp-5);
   font: 700 1rem var(--font); text-decoration: none;
-  border-radius: var(--radius-pill); transition: background var(--transition);
+  border-radius: var(--radius-pill);
 }
+@media (prefers-reduced-motion: no-preference) { .btn { transition: background var(--transition); } }
 .btn--primary { background: var(--ink); color: var(--paper); }
 .btn--primary:hover { background: var(--charcoal); }
 .btn-link {
