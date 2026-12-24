@@ -19,6 +19,14 @@
 
 ## Hecho
 
+- 24-dic · Página `/social/` y `/en/social/`: Instagram,
+  Telegram y LinkedIn con los textos aprobados, enlace «Redes» /
+  «Social» en todos los pies, LinkedIn en el `sameAs`, sitemap y
+  `build_site.sh`. GIPHY espera a D-07. Revisada por SEO sin
+  bloqueos (indexable; descripciones y redirección de idioma
+  aplicadas). Sí de Alex en este chat.
+- 23-dic · **Publicado `8d0d750`** (sí de Alex en este chat): ayuda de
+  Garaticker con la línea de lugar. `publish.sh` y `--live` en verde.
 - 23-dic · Ayuda de Garaticker sincronizada desde `761e345`: solo añade
   la línea de lugar al pie (16 páginas). Sí de Alex en este
   chat para publicarla.

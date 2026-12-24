@@ -1,11 +1,7 @@
 # Plan: página `/social/` y enlaces a GIPHY
 
-- **Estado:** borrador del 24-nov-2026. No se construye todavía: espera
-  a la Fase 1, los pasos 5 a 10 de `brand/social/plan-2026-11-24.md`,
-  que hace Alex (miniaturas de Telegram, Instagram, LinkedIn y colección
-  de GIPHY). Arranca cuando Alex abra LinkedIn: Marca ·
-  Social pasa la URL y los textos a Marca, y Marca avisa aquí. No espera
-  a GIPHY, que se añade después.
+- **Estado:** publicada el 24-dic-2026 con la URL de LinkedIn
+  (llegó por Marca). Revisada por SEO, con el sí de Alex. GIPHY se añade después (D-07).
 - **Origen:** dos peticiones de Marca · Social en `admin/web-backlog.md`
   (24-nov). Textos de cada red en `brand/social/copy-2026-11-24.md`; borrador de
   la página en `brand/social/social-page-2026-11-24.md`.
@@ -40,10 +36,10 @@ enlace que irá en la bio de Instagram (copy de Marca · Social).
 
 | Pieza | Estado | Desbloquea |
 |---|---|---|
-| La página entera | Espera a la Fase 1 | Que Alex abra LinkedIn; avisa Marca con URL y textos |
+| La página entera | Publicada (24-dic) | Nada |
 | Instagram | `https://www.instagram.com/sanchesque` (ya en el pie) | Nada |
 | Telegram | `https://t.me/sanchesque` (ya en el pie) | Nada |
-| LinkedIn | La página de empresa aún no existe | Que exista y su URL |
+| LinkedIn | `https://www.linkedin.com/company/sanchesque` | Nada |
 | GIPHY | Canal de marca sin aprobar | D-07 y su URL |
 | Textos | Aprobados de nuevo por Alex el 22-dic en `brand/social/social-page-2026-11-24.md` | Nada |
 
@@ -67,8 +63,8 @@ enlace que irá en la bio de Instagram (copy de Marca · Social).
 1. ¿Se enlazan las tiendas de Garaticker (App Store, Google Play) en
    `/social/` cuando existan, o solo en su página?
 2. Orden de los perfiles en la página.
-3. ¿La página se indexa (sitemap) o lleva `noindex` por ser solo un
-   índice de enlaces? Lo valora la subsesión de SEO.
+
+Resuelta el 24-dic (SEO): la página se indexa y va en el sitemap.
 
 Resueltas el 24-nov (Marca): qué es la Fase 1 y qué canales de producto
 entran (arriba, en «Estado» y §2).

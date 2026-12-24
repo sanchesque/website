@@ -57,4 +57,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sanchesque.com/en/legal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sanchesque.com/legal/"/>
   </url>
+  <url>
+    <loc>https://sanchesque.com/social/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sanchesque.com/social/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanchesque.com/en/social/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sanchesque.com/social/"/>
+  </url>
+  <url>
+    <loc>https://sanchesque.com/en/social/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sanchesque.com/social/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanchesque.com/en/social/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sanchesque.com/social/"/>
+  </url>
 </urlset>
