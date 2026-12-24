@@ -745,7 +745,15 @@
   
       <script src="../assets/javascripts/bundle.77dd0ce9.min.js"></script>
       
-    
+    <script>
+    document.querySelectorAll('label.md-header__button[for="__search"]').forEach(function (l) {
+      l.tabIndex = 0;
+      l.setAttribute("role", "button");
+      l.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); l.click(); }
+      });
+    });
+  </script>
   
     <!-- GoatCounter: visit counter without cookies or personal data -->
     <script data-goatcounter="https://sanchesque.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

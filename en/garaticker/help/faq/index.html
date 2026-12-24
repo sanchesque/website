@@ -819,7 +819,7 @@
 <h2 id="how-do-i-report-a-problem">How do I report a problem?<a class="headerlink" href="#how-do-i-report-a-problem" title="Permanent link">&para;</a></h2>
 <p>Write to us at <a href="mailto:hello@sanchesque.com">hello@sanchesque.com</a> with your phone, the app version and what happened. First, check the page for your platform: <a href="../whatsapp/">WhatsApp</a>, <a href="../telegram/">Telegram</a>, <a href="../signal/">Signal</a> or <a href="../imessage/">iMessage</a>.</p>
 <h2 id="what-data-do-you-keep">What data do you keep?<a class="headerlink" href="#what-data-do-you-keep" title="Permanent link">&para;</a></h2>
-<p>Very little. You do not need an account: the app does not ask for your name, email or phone number. There are no ads, no tracking and no third-party analytics. Your favourites and settings stay on your phone. If you send a request, see <a href="../requests/">what is stored</a>.</p>
+<p>Very little: we look after your privacy. You do not need an account: the app does not ask for your name, email or phone number. There are no ads, no tracking and no third-party analytics. Your favourites and settings stay on your phone. If you send a request, see <a href="../requests/">what is stored</a>.</p>
 
 
 
@@ -929,7 +929,15 @@
   
       <script src="../assets/javascripts/bundle.77dd0ce9.min.js"></script>
       
-    
+    <script>
+    document.querySelectorAll('label.md-header__button[for="__search"]').forEach(function (l) {
+      l.tabIndex = 0;
+      l.setAttribute("role", "button");
+      l.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); l.click(); }
+      });
+    });
+  </script>
   
     <!-- GoatCounter: visit counter without cookies or personal data -->
     <script data-goatcounter="https://sanchesque.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

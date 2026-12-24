@@ -819,7 +819,7 @@
 <h2 id="cómo-aviso-de-un-problema">¿Cómo aviso de un problema?<a class="headerlink" href="#cómo-aviso-de-un-problema" title="Permanent link">&para;</a></h2>
 <p>Escríbenos a <a href="mailto:hello@sanchesque.com">hello@sanchesque.com</a> con tu móvil, la versión de la app y lo que ha pasado. Antes, mira la página de la plataforma: <a href="../whatsapp/">WhatsApp</a>, <a href="../telegram/">Telegram</a>, <a href="../signal/">Signal</a> o <a href="../imessage/">iMessage</a>.</p>
 <h2 id="qué-datos-guardan">¿Qué datos guardan?<a class="headerlink" href="#qué-datos-guardan" title="Permanent link">&para;</a></h2>
-<p>Muy pocos. No hace falta cuenta: la app no pide nombre, correo ni teléfono. No hay publicidad, ni seguimiento, ni analítica de terceros. Tus favoritos y ajustes se guardan solo en tu móvil. Si envías una petición, mira <a href="../requests/">qué se guarda</a>.</p>
+<p>Muy pocos: cuidamos tu privacidad. No hace falta cuenta: la app no pide nombre, correo ni teléfono. No hay publicidad, ni seguimiento, ni analítica de terceros. Tus favoritos y ajustes se guardan solo en tu móvil. Si envías una petición, mira <a href="../requests/">qué se guarda</a>.</p>
 
 
 
@@ -929,7 +929,15 @@
   
       <script src="../assets/javascripts/bundle.77dd0ce9.min.js"></script>
       
-    
+    <script>
+    document.querySelectorAll('label.md-header__button[for="__search"]').forEach(function (l) {
+      l.tabIndex = 0;
+      l.setAttribute("role", "button");
+      l.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); l.click(); }
+      });
+    });
+  </script>
   
     <!-- GoatCounter: visit counter without cookies or personal data -->
     <script data-goatcounter="https://sanchesque.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

@@ -19,6 +19,11 @@
 
 ## Hecho
 
+- 24-dic · Ayuda de Garaticker sincronizada desde `8acb6f7`: la lupa se
+  alcanza con Tab en móvil y la FAQ dice «privacidad» / «privacy».
+  Probado en Chromium con la CSP real. Sí de Alex en este chat.
+- 24-dic · **Publicado `8cd799e`** (sí de Alex en este chat): los dos
+  arreglos de la prueba en Firefox y WebKit. `--live` en verde.
 - 24-dic · Prueba en Firefox 162 y en el WebKit de macOS (encargo de
   Gestión): 25 direcciones a 320, 375 y 1280 px, sin
   desbordes, fallos de axe ni errores. `/social/`: teclado, foco,
